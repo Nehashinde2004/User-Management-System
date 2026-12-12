@@ -26,6 +26,8 @@ Frontend
 - React Router
 - Axios
 - CSS
+
+
 Architecture
 React + Vite Frontend
         |
@@ -39,6 +41,8 @@ User Auth Service (Spring Boot)
         |
         v
       MySQL
+
+      
 Project Structure
 User-Management-System/
 ├── Backend/
@@ -51,6 +55,9 @@ User-Management-System/
     └── user-management-frontend/
         ├── package.json
         └── src/
+
+
+        
 Prerequisites
 Install the following before running the project:
 - Java (version compatible with the Maven projects)

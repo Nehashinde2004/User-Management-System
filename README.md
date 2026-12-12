@@ -28,36 +28,6 @@ Frontend
 - CSS
 
 
-Architecture
-React + Vite Frontend
-        |
-        | HTTP / REST
-        v
-Auth Service (Spring Boot)
-        |
-        | Internal REST API
-        v
-User Auth Service (Spring Boot)
-        |
-        v
-      MySQL
-
-      
-Project Structure
-User-Management-System/
-├── Backend/
-│   ├── auth-service/
-│   │   └── auth-service/
-│   └── user-auth-service/
-│       └── user-auth-service/
-└── fronted/
-    ├── package.json
-    └── user-management-frontend/
-        ├── package.json
-        └── src/
-
-
-        
 Prerequisites
 Install the following before running the project:
 - Java (version compatible with the Maven projects)
@@ -84,6 +54,7 @@ cd Backend/user-auth-service/user-auth-service
 On Windows CMD:
 mvnw.cmd spring-boot:run
 Make sure the configured ports and internal service URL match your local configuration.
+
 Run the Frontend
 cd fronted/user-management-frontend
 npm install

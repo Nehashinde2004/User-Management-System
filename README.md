@@ -1,5 +1,6 @@
 User Management System
 A full-stack User Management System built with Spring Boot microservices and React. The application supports user registration, secure login, JWT-based authentication, and viewing profile details.
+
 Features
 - User registration
 - Login with username and password

@@ -1,0 +1,221 @@
+
+/* ===== Login Page Background ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+.login-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 15% 20%, rgba(91, 76, 230, 0.35), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(0, 190, 255, 0.20), transparent 35%),
+        linear-gradient(135deg, #10172e, #172554, #312e81);
+}
+
+/* Background Decorative Shapes */
+
+.login-page::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(99, 102, 241, 0.18);
+    filter: blur(5px);
+    top: -120px;
+    right: -80px;
+}
+
+.login-page::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: rgba(14, 165, 233, 0.15);
+    filter: blur(5px);
+    bottom: -100px;
+    left: -70px;
+}
+
+/* ===== Login Card ===== */
+
+.login-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 45px 40px;
+    position: relative;
+    z-index: 1;
+
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 20px;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.30);
+
+    animation: cardAppear 0.6s ease;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Login Heading ===== */
+
+.login-icon {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-icon h2 {
+    color: #172554;
+    font-size: 32px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    margin: 0;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    margin: 12px 0 32px;
+}
+
+/* ===== Form ===== */
+
+.login-form {
+    width: 100%;
+}
+
+.login-form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.login-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 9px;
+}
+
+.login-form-group input {
+    width: 100%;
+    height: 49px;
+    padding: 0 15px;
+
+    border: 1px solid #dbe2ea;
+    border-radius: 9px;
+
+    background: #f8fafc;
+    color: #1e293b;
+
+    font-size: 14px;
+    outline: none;
+
+    transition: all 0.25s ease;
+}
+
+.login-form-group input::placeholder {
+    color: #94a3b8;
+}
+
+.login-form-group input:focus {
+    background: #ffffff;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+/* ===== Login Button ===== */
+
+.login-btn {
+    width: 100%;
+    height: 50px;
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.login-btn:hover:not(:disabled) {
+    background: linear-gradient(135deg, #4338ca, #4f46e5);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+}
+
+.login-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.login-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* ===== Register Link ===== */
+
+.signup-text {
+    text-align: center;
+    margin: 27px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.signup-link {
+    color: #4f46e5;
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 5px;
+    transition: color 0.2s ease;
+}
+
+.signup-link:hover {
+    color: #312e81;
+    text-decoration: underline;
+}
+
+/* ===== Responsive Design ===== */
+
+@media (max-width: 480px) {
+    .login-page {
+        padding: 20px 15px;
+    }
+
+    .login-card {
+        padding: 35px 24px;
+        border-radius: 16px;
+    }
+
+    .login-icon h2 {
+        font-size: 28px;
+    }
+}

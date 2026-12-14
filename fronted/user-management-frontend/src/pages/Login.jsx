@@ -33,10 +33,10 @@ function Login() {
 
             console.log("Login successful:", response.data);
 
-            // Save JWT Token
+           
             localStorage.setItem("token", response.data.token);
 
-            // Save User Details
+            
             const user = {
                 username: response.data.username,
                 firstName: response.data.firstName,

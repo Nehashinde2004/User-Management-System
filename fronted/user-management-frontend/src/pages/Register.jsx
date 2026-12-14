@@ -23,7 +23,7 @@ function Register() {
     const [loading, setLoading] = useState(false);
     const [passwordWarning, setPasswordWarning] = useState("");
 
-    // Handle Input Changes
+ 
     const handleChange = (e) => {
         const { name, value } = e.target;
 
@@ -31,8 +31,7 @@ function Register() {
             ...prev,
             [name]: value
         }));
-
-        // Password live validation
+  
         if (name === "password") {
             const specialCharPattern = /[^A-Za-z0-9]/;
 
@@ -46,7 +45,7 @@ function Register() {
         }
     };
 
-    // Handle Registration
+    
     const handleSubmit = async (e) => {
         e.preventDefault();
 
@@ -56,7 +55,7 @@ function Register() {
             return;
         }
 
-        // Name validation
+        
         const namePattern = /^[A-Za-z ]+$/;
 
         if (!namePattern.test(formData.firstName.trim())) {
@@ -69,7 +68,7 @@ function Register() {
             return;
         }
 
-        // Password validation
+       
         const passwordPattern =
             /^(?=.*[A-Za-z])(?=.*[0-9])[A-Za-z0-9]{8,}$/;
 
@@ -80,7 +79,7 @@ function Register() {
             return;
         }
 
-        // DOB validation
+       
         const today = new Date().toISOString().split("T")[0];
 
         if (!formData.dob || formData.dob >= today) {
@@ -88,19 +87,19 @@ function Register() {
             return;
         }
 
-        // Phone validation
+        
         if (!/^[0-9]{10}$/.test(formData.phoneNumber)) {
             alert("Enter a valid 10 digit phone number.");
             return;
         }
 
-        // Postal code validation
+       
         if (!/^[0-9]{6}$/.test(formData.postalCode)) {
             alert("Enter a valid 6 digit postal code.");
             return;
         }
 
-        // Address validation
+        
         if (
             !formData.addressLine1.trim() ||
             !formData.addressLine3.trim()
@@ -153,7 +152,7 @@ function Register() {
             <div className="blob blob-bottom-left"></div>
             <div className="blob blob-bottom-right"></div>
 
-            {/* Registration Card */}
+           
             <div className="register-card">
 
                 <div className="register-header">
@@ -166,7 +165,7 @@ function Register() {
                     onSubmit={handleSubmit}
                 >
 
-                    {/* Username */}
+                  
                     <div className="form-group">
                         <label>
                             Username <span>*</span>
@@ -183,8 +182,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* Password */}
-                    <div className="form-group">
+                  <div className="form-group">
                         <label>
                             Password <span>*</span>
                         </label>
@@ -206,8 +204,7 @@ function Register() {
                         )}
                     </div>
 
-                    {/* First Name */}
-                    <div className="form-group">
+                     <div className="form-group">
                         <label>
                             First Name <span>*</span>
                         </label>
@@ -222,7 +219,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* Last Name */}
+                  
                     <div className="form-group">
                         <label>
                             Last Name <span>*</span>
@@ -238,7 +235,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* DOB */}
+                   
                     <div className="form-group">
                         <label>
                             Date of Birth <span>*</span>
@@ -254,7 +251,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* Phone Number */}
+                   
                     <div className="form-group">
                         <label>
                             Phone Number <span>*</span>
@@ -271,7 +268,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* Address Line 1 */}
+                    
                     <div className="form-group">
                         <label>
                             Address Line 1 <span>*</span>
@@ -298,7 +295,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* Address Line 3 */}
+                  
                     <div className="form-group">
                         <label>
                             Address Line 3 <span>*</span>
@@ -314,7 +311,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* Postal Code */}
+                   
                     <div className="form-group">
                         <label>
                             Postal Code <span>*</span>
@@ -331,7 +328,7 @@ function Register() {
                         />
                     </div>
 
-                    {/* Register Button */}
+                   
                     <div className="register-action">
                         <button
                             type="submit"

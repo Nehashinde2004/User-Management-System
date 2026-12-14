@@ -1,5 +1,4 @@
 
-/* ===== Profile Page ===== */
 
 * {
     box-sizing: border-box;
@@ -23,7 +22,7 @@
         linear-gradient(135deg, #10172e, #172554, #312e81);
 }
 
-/* Background Decoration */
+
 
 .profile-page::before {
     content: "";
@@ -49,7 +48,6 @@
     left: -70px;
 }
 
-/* ===== Logout Button ===== */
 
 .profile-logout-btn {
     position: absolute;
@@ -80,7 +78,7 @@
     transform: translateY(-2px);
 }
 
-/* ===== Profile Card ===== */
+
 
 .profile-content {
     width: 100%;
@@ -112,7 +110,6 @@
     }
 }
 
-/* ===== Profile Heading ===== */
 
 .profile-content h2 {
     text-align: center;
@@ -127,7 +124,7 @@
     border-bottom: 1px solid #e2e8f0;
 }
 
-/* ===== Profile Details ===== */
+
 
 .profile-content p {
     display: flex;
@@ -161,7 +158,7 @@
     font-weight: 700;
 }
 
-/* ===== Responsive Design ===== */
+
 
 @media (max-width: 600px) {
 
